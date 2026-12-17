@@ -1,0 +1,8 @@
+.git
+.gitlab-ci.yml
+tests
+scripts
+sbom
+docs
+*.md
+node_modules

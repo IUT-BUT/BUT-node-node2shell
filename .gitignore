@@ -1,0 +1,5 @@
+node_modules/
+sbom-output/
+*.log
+.idea/
+.vscode/

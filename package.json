@@ -1,0 +1,15 @@
+{
+  "name": "sbomsentinel-node-node2shell",
+  "version": "0.1.0",
+  "description": "Laboratoire SBOM Sentinel : application Node.js sans dépendance npm, vulnérable via le runtime (CVE-2026-111497).",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/unit/*.test.js"
+  },
+  "engines": {
+    "node": ">=24.22.0 <25"
+  }
+}
